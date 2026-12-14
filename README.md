@@ -1,0 +1,1 @@
+The following repo contains assignments and small coding assignments and exercises to improve coding habits and get similar professional habits to contribute in repository and later it would be easy for me to track my journey and progress 
