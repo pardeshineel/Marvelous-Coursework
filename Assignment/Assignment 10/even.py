@@ -1,7 +1,7 @@
 
 def even(value1):
     for n in range(1, value1+1):
-        if value1%2!=0:
+        if value1%2==0:
             print(n)
         else:
             continue
